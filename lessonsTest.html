@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReaKodeR - Python Lesson</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007BFF",
+              "accent": "#28A745",
+              "error": "#DC3545",
+              "background-light": "#FFFFFF",
+              "background-dark": "#121212",
+              "surface-light": "#F8F9FA",
+              "surface-dark": "#1E1E1E",
+              "text-light": "#212529",
+              "text-dark": "#EAEAEA",
+              "text-muted-light": "#6c757d",
+              "text-muted-dark": "#9E9E9E",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative min-h-screen w-full flex-col">
+<!-- Header Bar -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-surface-light dark:border-surface-dark">
+<div class="flex items-center p-4">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">arrow_back</span>
+</button>
+<div class="flex-1 text-center pr-10">
+<h1 class="text-lg font-bold leading-tight">Python: Variables</h1>
+<div class="w-full bg-surface-light dark:bg-surface-dark rounded-full h-1.5 mt-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 50%"></div>
+</div>
+</div>
+<div class="w-auto"><p class="text-text-muted-light dark:text-text-muted-dark text-base font-bold shrink-0">2/4</p></div>
+</div>
+</header>
+<!-- Tab Navigation -->
+<nav class="sticky top-[73px] z-10 bg-background-light dark:bg-background-dark border-b border-surface-light dark:border-surface-dark">
+<div class="flex px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Lesson</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-muted-light dark:text-text-muted-dark pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Practice</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-muted-light dark:text-text-muted-dark pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Test</p>
+</a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="p-4 pb-24 space-y-6">
+<!-- Lesson Content Card -->
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-lg">
+<h2 class="text-xl font-bold mb-2">What are Variables?</h2>
+<p class="text-base font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark">
+                    In programming, variables are used to store information to be referenced and manipulated in a computer program. They also provide a way of labeling data with a descriptive name, so our programs can be understood more clearly.
+                </p>
+</div>
+<!-- Image Card -->
+<div class="w-full bg-surface-light dark:bg-surface-dark rounded-lg overflow-hidden">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" data-alt="A diagram showing a box labeled 'variable' containing a value." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWWiDDz-QT42vSa9EPSO3hSlmlf3jEVJd5yLWXGhQwsk0iXkLPK7Yv4IyrEv8maAEwbXiQYC2roLxqmW06qadcN98PyT6y9XPGPYeiiL7m38JMwJw8QBq22s-JkFg6krIvwdxcwmW42Iw5rcXPSfKIOICYwk3rXA7mbjq8YhY79464Uy_YnkUEpX8kJ154nYmfXxLjDiXLCjY7VNtKnjGr6JSQqAV02AhjroCkStXMcqJwvSPqArdwPlcMewGywcUKXlU7__JQmJE");'></div>
+</div>
+<!-- Interactive Code Editor Card -->
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-lg">
+<p class="text-base font-normal leading-relaxed text-text-muted-light dark:text-text-muted-dark mb-4">
+                    Below is an example of a code editor. Try running the code to see the output.
+                </p>
+<div class="bg-black/80 dark:bg-[#0d1117] rounded-lg p-4 font-mono text-sm text-white">
+<code>
+<span class="text-purple-400"># This is a variable</span><br/>
+<span class="text-blue-400">user_name</span> = <span class="text-green-400">"Alex"</span><br/>
+<span class="text-purple-400"># Now we print the value</span><br/>
+<span class="text-red-400">print</span>(<span class="text-blue-400">user_name</span>)
+                    </code>
+</div>
+<button class="w-full bg-primary text-white font-bold py-3 px-4 rounded-lg mt-4 flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+                    Run Code
+                </button>
+<div class="mt-4 bg-black/5 dark:bg-white/5 rounded-lg p-4">
+<p class="font-mono text-sm text-text-light dark:text-text-dark">&gt; Alex</p>
+</div>
+</div>
+<!-- Test Section Example (Initially Hidden/On Another Tab) -->
+<!-- This is an example of what the test tab could contain -->
+<div class="border-t border-surface-light dark:border-surface-dark pt-6">
+<h2 class="text-2xl font-bold mb-4 text-center">Test your Knowledge</h2>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-lg space-y-4">
+<p class="font-semibold">Question 1/5: Which is the correct way to declare a variable in Python?</p>
+<div class="space-y-3">
+<button class="w-full text-left p-3 border border-surface-light dark:border-gray-600 rounded-lg hover:bg-primary/10 hover:border-primary">A) var name = "John"</button>
+<button class="w-full text-left p-3 border-2 border-accent bg-accent/10 rounded-lg">B) name = "John"</button>
+<button class="w-full text-left p-3 border border-surface-light dark:border-gray-600 rounded-lg hover:bg-primary/10 hover:border-primary">C) string name = "John"</button>
+</div>
+<div class="bg-accent/10 text-accent p-3 rounded-lg flex items-center gap-2 mt-4">
+<span class="material-symbols-outlined">check_circle</span>
+<p class="font-semibold text-sm">Correct! `name = "John"` is the right syntax.</p>
+</div>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark p-4 rounded-lg space-y-4 mt-6">
+<p class="font-semibold">Question 2/5: What will `print(x)` output?</p>
+<div class="bg-black/80 dark:bg-[#0d1117] rounded-lg p-4 font-mono text-sm text-white mb-4">
+<code>
+<span class="text-blue-400">x</span> = <span class="text-yellow-400">10</span><br/>
+<span class="text-blue-400">x</span> = <span class="text-yellow-400">20</span><br/>
+<span class="text-red-400">print</span>(<span class="text-blue-400">x</span>)
+                        </code>
+</div>
+<div class="space-y-3">
+<button class="w-full text-left p-3 border-2 border-error bg-error/10 rounded-lg">A) 10</button>
+<button class="w-full text-left p-3 border border-surface-light dark:border-gray-600 rounded-lg hover:bg-primary/10 hover:border-primary">B) 20</button>
+<button class="w-full text-left p-3 border border-surface-light dark:border-gray-600 rounded-lg hover:bg-primary/10 hover:border-primary">C) Error</button>
+</div>
+<div class="bg-error/10 text-error p-3 rounded-lg flex items-center gap-2 mt-4">
+<span class="material-symbols-outlined">cancel</span>
+<p class="font-semibold text-sm">Not quite. Variables can be reassigned.</p>
+</div>
+</div>
+</div>
+<!-- Score Display Example -->
+<div class="border-t border-surface-light dark:border-surface-dark pt-6 text-center">
+<h2 class="text-2xl font-bold mb-4">Test Complete!</h2>
+<div class="relative w-48 h-48 mx-auto flex items-center justify-center">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<path class="stroke-current text-surface-light dark:text-surface-dark" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-width="3"></path>
+<path class="stroke-current text-accent" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-dasharray="100, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-4xl font-extrabold text-accent">100</span>
+<span class="text-sm font-semibold text-text-muted-light dark:text-text-muted-dark">/ 100</span>
+</div>
+</div>
+<p class="mt-4 text-lg font-semibold">Perfect Score!</p>
+<button class="w-full bg-accent text-white font-bold py-3 px-4 rounded-lg mt-6 hover:bg-accent/90 transition-colors">
+                    Continue to Next Lesson
+                </button>
+</div>
+</main>
+<!-- Floating Action Button (FAB) -->
+<button class="fixed bottom-6 right-6 bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-primary/90 transition-transform hover:scale-105">
+<span class="material-symbols-outlined" style="font-size: 28px;">smart_toy</span>
+</button>
+</div>
+</body></html>

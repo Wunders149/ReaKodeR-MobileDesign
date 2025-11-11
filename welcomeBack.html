@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ReaKodeR - Log In</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3182CE",
+              "background-light": "#f6f8f6",
+              "background-dark": "#1A202C",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark dark group/design-root" style='font-family: "Inter", "Noto Sans", sans-serif;'>
+<div class="flex w-full grow flex-col px-4 pt-10">
+<!-- Logo -->
+<div class="flex justify-center pb-8">
+<div class="flex items-center gap-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
+<span class="material-symbols-outlined text-white" style="font-size: 28px;">code</span>
+</div>
+<p class="text-3xl font-bold text-slate-800 dark:text-slate-200">ReaKodeR</p>
+</div>
+</div>
+<!-- Header -->
+<div class="text-center">
+<h1 class="text-slate-800 dark:text-white tracking-tight text-3xl font-bold leading-tight">Welcome Back!</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pt-2">Education sans frontière</p>
+</div>
+<div class="flex-grow flex flex-col justify-center py-8">
+<!-- Form Fields -->
+<div class="flex flex-col gap-4">
+<label class="flex flex-col w-full">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal pb-2">Email or Username</p>
+<div class="flex w-full items-stretch rounded-lg">
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">person</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 h-14 placeholder:text-slate-500 dark:placeholder:text-slate-500 p-3.5 rounded-l-none text-base font-normal leading-normal" placeholder="Enter your email or username" value=""/>
+</div>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full items-stretch rounded-lg">
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">lock</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 h-14 placeholder:text-slate-500 dark:placeholder:text-slate-500 p-3.5 rounded-r-none border-r-0 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="text-slate-500 dark:text-slate-400 flex border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 items-center justify-center pr-4 rounded-r-lg border-l-0 cursor-pointer">
+<span class="material-symbols-outlined" style="font-size: 24px;">visibility_off</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Forgot Password -->
+<div class="pt-4 text-right">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<!-- Log In Button -->
+<div class="pt-6">
+<button class="flex h-14 w-full items-center justify-center gap-2 rounded-lg bg-primary px-6 text-base font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Log In</button>
+</div>
+<!-- SSO Section -->
+<div class="relative flex items-center py-8">
+<div class="flex-grow border-t border-slate-300 dark:border-slate-700"></div>
+<span class="mx-4 flex-shrink text-sm text-slate-500 dark:text-slate-400">Or log in with</span>
+<div class="flex-grow border-t border-slate-300 dark:border-slate-700"></div>
+</div>
+<div class="flex flex-col gap-4">
+<button class="flex h-14 w-full items-center justify-center gap-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 px-6 text-base font-medium text-slate-800 dark:text-slate-200 shadow-sm transition-all hover:bg-slate-200 dark:hover:bg-slate-800">
+<img alt="Google logo" class="h-6 w-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACvkVnJKMN_YXC9bUhIgjVISN0DgJlnlNsYkvtVt2oDuCEEfyuZPvUtZ3Gh5sCXb7hLhANJqqE86N6FDGABTnzPNrXnDskzWRYFabFZUZxKFgeY02H2UuR5_Yvqppu8Hx3zalQMtOMNX0kywmPGI3cpyTieA-4pXLqiLls0wbWLuO__bIP4GRrHbS_vB4GOVegnFfsUAgPUijT82H82IT5Ltsb7sKbbZixgrijwBXHARXFoWL_5DK_ns62kS6GFa9tI3_WxJH-M28"/>
+                        Continue with Google
+                    </button>
+<button class="flex h-14 w-full items-center justify-center gap-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/50 px-6 text-base font-medium text-slate-800 dark:text-slate-200 shadow-sm transition-all hover:bg-slate-200 dark:hover:bg-slate-800">
+<svg aria-hidden="true" class="h-6 w-6 text-slate-800 dark:text-slate-200" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.165 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" fill-rule="evenodd"></path></svg>
+                        Continue with GitHub
+                    </button>
+</div>
+</div>
+<!-- Sign Up Link -->
+<div class="flex-shrink-0 py-8 text-center">
+<p class="text-sm text-slate-600 dark:text-slate-400">
+                    Need an account? <a class="font-medium text-primary hover:underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</div>
+</body></html>

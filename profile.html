@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13ec5b",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex-1 pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-16 items-center justify-between bg-background-light/80 px-4 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight text-zinc-900 dark:text-white">My Profile</h1>
+<div class="flex size-12 shrink-0 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-transparent p-0 text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col items-center gap-4">
+<div class="flex flex-col items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32" data-alt="User avatar with a colorful abstract background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQ1O1pQgt4zHRFMCcThfOvmYy32k8C733Ba-4sNEPu8EFLAS-EX6eqq0nXPd6VL2Zeqw47VtJ75IZo78SV7nr2LLlIq1X1y3wsX6kzOWnx8aMnfdVZa9C14XGJoiQX2gHQEDg-lT4gSj5EKyhKQnANE93OAV35bChMety5eAEc-vfMDkf7NS7KP0ffb3khCbIUSAAEVQRWmt-U-tk9Jpm76kfc0zDe2aR1POUYykCt5PEOvqPNuOKCkGdQlBn2EX2Md5i0zq566oQ");'></div>
+<div class="absolute bottom-0 right-0 flex h-8 w-8 items-center justify-center rounded-full border-2 border-background-dark bg-primary/20 backdrop-blur-sm">
+<span class="material-symbols-outlined text-sm text-primary">edit</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Alex Doe</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-base font-normal leading-normal text-center">alex.doe@reakoder.com</p>
+</div>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 w-full bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] @[480px]:w-auto">
+<span class="truncate">Edit Profile</span>
+</button>
+</div>
+</div>
+<!-- Current Level -->
+<div class="px-4 pt-5">
+<div class="rounded-xl border border-white/10 bg-zinc-900/10 dark:bg-zinc-900/40 p-4">
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-3">Current Level</h2>
+<div class="flex flex-col gap-3">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Syntax Sorcerer</p>
+<p class="text-zinc-900 dark:text-white text-sm font-normal leading-normal">750/1000 XP</p>
+</div>
+<div class="rounded bg-zinc-300 dark:bg-zinc-700">
+<div class="h-2 rounded bg-primary" style="width: 75%;"></div>
+</div>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal">Next level: Code Wizard</p>
+</div>
+</div>
+</div>
+<!-- Learning Parcours -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Learning Parcours</h2>
+<div class="px-4">
+<ul class="space-y-0">
+<li class="relative flex items-start gap-4 pb-8">
+<div class="absolute left-[11px] top-[14px] h-full w-0.5 bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="relative z-10 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-primary text-zinc-900 dark:text-background-dark">
+<span class="material-symbols-outlined !text-base">check</span>
+</div>
+<div class="flex-grow pt-0.5">
+<p class="font-medium text-zinc-900 dark:text-white">Completed: Intro to Python</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Jan 15, 2024</p>
+</div>
+</li>
+<li class="relative flex items-start gap-4 pb-8">
+<div class="absolute left-[11px] top-[14px] h-full w-0.5 bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="relative z-10 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-primary text-zinc-900 dark:text-background-dark">
+<span class="material-symbols-outlined !text-base">check</span>
+</div>
+<div class="flex-grow pt-0.5">
+<p class="font-medium text-zinc-900 dark:text-white">Completed: Data Structures Basics</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Feb 28, 2024</p>
+</div>
+</li>
+<li class="relative flex items-start gap-4">
+<div class="relative z-10 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full border-2 border-primary bg-background-light dark:bg-background-dark">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+</div>
+<div class="flex-grow pt-0.5">
+<p class="font-medium text-zinc-900 dark:text-white">In Progress: API Fundamentals</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Started: Mar 10, 2024</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Validated Subjects -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Validated Subjects</h2>
+<div class="flex flex-wrap gap-2 px-4">
+<div class="flex items-center gap-2 rounded-lg bg-primary/20 px-3 py-1.5">
+<span class="material-symbols-outlined !text-sm text-primary">code</span>
+<span class="text-sm font-medium text-primary">Python</span>
+</div>
+<div class="flex items-center gap-2 rounded-lg bg-primary/20 px-3 py-1.5">
+<span class="material-symbols-outlined !text-sm text-primary">data_object</span>
+<span class="text-sm font-medium text-primary">JavaScript</span>
+</div>
+<div class="flex items-center gap-2 rounded-lg bg-primary/20 px-3 py-1.5">
+<span class="material-symbols-outlined !text-sm text-primary">account_tree</span>
+<span class="text-sm font-medium text-primary">Data Structures</span>
+</div>
+<div class="flex items-center gap-2 rounded-lg bg-primary/20 px-3 py-1.5">
+<span class="material-symbols-outlined !text-sm text-primary">css</span>
+<span class="text-sm font-medium text-primary">Flexbox</span>
+</div>
+</div>
+<!-- Certificates -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Certificates</h2>
+<div class="flex snap-x snap-mandatory scroll-p-4 auto-cols-[85%] gap-4 overflow-x-auto px-4 pb-4 scrollbar-hide">
+<div class="flex w-full flex-shrink-0 snap-start flex-col gap-3 rounded-xl border border-white/10 bg-zinc-900/10 p-4 dark:bg-zinc-900/40">
+<div class="flex items-start justify-between gap-4">
+<div class="flex-grow">
+<p class="font-bold text-zinc-900 dark:text-white">Certificate of Completion</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Python Basics</p>
+</div>
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+</div>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Issued: Jan 15, 2024</p>
+<button class="mt-2 flex h-9 w-full items-center justify-center rounded-lg bg-primary/20 text-sm font-bold text-primary">View Certificate</button>
+</div>
+<div class="flex w-full flex-shrink-0 snap-start flex-col gap-3 rounded-xl border border-white/10 bg-zinc-900/10 p-4 dark:bg-zinc-900/40">
+<div class="flex items-start justify-between gap-4">
+<div class="flex-grow">
+<p class="font-bold text-zinc-900 dark:text-white">Certificate of Completion</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Data Structures</p>
+</div>
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+</div>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Issued: Feb 28, 2024</p>
+<button class="mt-2 flex h-9 w-full items-center justify-center rounded-lg bg-primary/20 text-sm font-bold text-primary">View Certificate</button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 z-10 border-t border-zinc-200 bg-background-light/80 backdrop-blur-sm dark:border-zinc-800 dark:bg-background-dark/80">
+<div class="mx-auto flex h-16 max-w-md items-center justify-around px-2">
+<a class="flex flex-col items-center justify-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="text-xs font-medium">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-bold">Profile</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-xs font-medium">Community</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>
